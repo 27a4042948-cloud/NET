@@ -1,0 +1,122 @@
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.csproj.AssemblyReference.cache
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.Frmchinh.resources
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.FrmBaoCaoBanHang.resources
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.FrmBaoCaoKetQuaHoatDongKinhDoanh.resources
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.FrmBaoCaoNhapHang.resources
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.FrmDangNhap.resources
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.FrmHoaDonNhapHang.resources
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.FrmKhachHang.resources
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.FrmMauSac.resources
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.FrmNhaCungCap.resources
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.FrmTimKiemHangHoa.resources
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.FrmTimKiemHoaDonBanHang.resources
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.FrmTimKiemHoaDonNhapHang.resources
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.FrmTimKiemKhachHang.resources
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.FrmTinhTrang.resources
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.Properties.Resources.resources
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.csproj.GenerateResource.cache
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.csproj.CoreCompileInputs.cache
+D:\CODE\NET\tester1-master\QLXM\bin\Debug\QLXM.exe.config
+D:\CODE\NET\tester1-master\QLXM\bin\Debug\QLXM.exe
+D:\CODE\NET\tester1-master\QLXM\bin\Debug\QLXM.pdb
+D:\CODE\NET\tester1-master\QLXM\bin\Debug\EPPlus.dll
+D:\CODE\NET\tester1-master\QLXM\bin\Debug\EPPlus.Interfaces.dll
+D:\CODE\NET\tester1-master\QLXM\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+D:\CODE\NET\tester1-master\QLXM\bin\Debug\System.Buffers.dll
+D:\CODE\NET\tester1-master\QLXM\bin\Debug\System.ComponentModel.Annotations.dll
+D:\CODE\NET\tester1-master\QLXM\bin\Debug\System.Memory.dll
+D:\CODE\NET\tester1-master\QLXM\bin\Debug\System.Numerics.Vectors.dll
+D:\CODE\NET\tester1-master\QLXM\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\CODE\NET\tester1-master\QLXM\bin\Debug\System.Security.Cryptography.Xml.dll
+D:\CODE\NET\tester1-master\QLXM\bin\Debug\EPPlus.xml
+D:\CODE\NET\tester1-master\QLXM\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+D:\CODE\NET\tester1-master\QLXM\bin\Debug\System.Buffers.xml
+D:\CODE\NET\tester1-master\QLXM\bin\Debug\System.Memory.xml
+D:\CODE\NET\tester1-master\QLXM\bin\Debug\System.Numerics.Vectors.xml
+D:\CODE\NET\tester1-master\QLXM\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\CODE\NET\tester1-master\QLXM\bin\Debug\System.Security.Cryptography.Xml.xml
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.csproj.Up2Date
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.exe
+D:\CODE\NET\tester1-master\QLXM\obj\Debug\QLXM.pdb
+D:\lập trình .net\BTL\BTL\QLXM\bin\Debug\QLXM.exe.config
+D:\lập trình .net\BTL\BTL\QLXM\bin\Debug\QLXM.exe
+D:\lập trình .net\BTL\BTL\QLXM\bin\Debug\QLXM.pdb
+D:\lập trình .net\BTL\BTL\QLXM\bin\Debug\EPPlus.dll
+D:\lập trình .net\BTL\BTL\QLXM\bin\Debug\EPPlus.Interfaces.dll
+D:\lập trình .net\BTL\BTL\QLXM\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+D:\lập trình .net\BTL\BTL\QLXM\bin\Debug\System.Buffers.dll
+D:\lập trình .net\BTL\BTL\QLXM\bin\Debug\System.ComponentModel.Annotations.dll
+D:\lập trình .net\BTL\BTL\QLXM\bin\Debug\System.Memory.dll
+D:\lập trình .net\BTL\BTL\QLXM\bin\Debug\System.Numerics.Vectors.dll
+D:\lập trình .net\BTL\BTL\QLXM\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\lập trình .net\BTL\BTL\QLXM\bin\Debug\System.Security.Cryptography.Xml.dll
+D:\lập trình .net\BTL\BTL\QLXM\bin\Debug\EPPlus.xml
+D:\lập trình .net\BTL\BTL\QLXM\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+D:\lập trình .net\BTL\BTL\QLXM\bin\Debug\System.Buffers.xml
+D:\lập trình .net\BTL\BTL\QLXM\bin\Debug\System.Memory.xml
+D:\lập trình .net\BTL\BTL\QLXM\bin\Debug\System.Numerics.Vectors.xml
+D:\lập trình .net\BTL\BTL\QLXM\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\lập trình .net\BTL\BTL\QLXM\bin\Debug\System.Security.Cryptography.Xml.xml
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.csproj.AssemblyReference.cache
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.Frmchinh.resources
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.FrmBaoCaoBanHang.resources
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.FrmBaoCaoKetQuaHoatDongKinhDoanh.resources
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.FrmBaoCaoNhapHang.resources
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.FrmDangNhap.resources
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.FrmHoaDonNhapHang.resources
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.FrmKhachHang.resources
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.FrmMauSac.resources
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.FrmNhaCungCap.resources
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.FrmTimKiemHangHoa.resources
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.FrmTimKiemHoaDonBanHang.resources
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.FrmTimKiemHoaDonNhapHang.resources
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.FrmTimKiemKhachHang.resources
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.FrmTinhTrang.resources
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.Properties.Resources.resources
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.csproj.GenerateResource.cache
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.csproj.CoreCompileInputs.cache
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.csproj.Up2Date
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.exe
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.pdb
+D:\lập trình .net\BTL\BTL\QLXM\obj\Debug\QLXM.FrmHangHoa.resources
+D:\CODE\NET\BTL\BTL\BTL\QLXM\bin\Debug\QLXM.exe.config
+D:\CODE\NET\BTL\BTL\BTL\QLXM\bin\Debug\QLXM.exe
+D:\CODE\NET\BTL\BTL\BTL\QLXM\bin\Debug\QLXM.pdb
+D:\CODE\NET\BTL\BTL\BTL\QLXM\bin\Debug\EPPlus.dll
+D:\CODE\NET\BTL\BTL\BTL\QLXM\bin\Debug\EPPlus.Interfaces.dll
+D:\CODE\NET\BTL\BTL\BTL\QLXM\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+D:\CODE\NET\BTL\BTL\BTL\QLXM\bin\Debug\System.Buffers.dll
+D:\CODE\NET\BTL\BTL\BTL\QLXM\bin\Debug\System.ComponentModel.Annotations.dll
+D:\CODE\NET\BTL\BTL\BTL\QLXM\bin\Debug\System.Memory.dll
+D:\CODE\NET\BTL\BTL\BTL\QLXM\bin\Debug\System.Numerics.Vectors.dll
+D:\CODE\NET\BTL\BTL\BTL\QLXM\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\CODE\NET\BTL\BTL\BTL\QLXM\bin\Debug\System.Security.Cryptography.Xml.dll
+D:\CODE\NET\BTL\BTL\BTL\QLXM\bin\Debug\EPPlus.xml
+D:\CODE\NET\BTL\BTL\BTL\QLXM\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+D:\CODE\NET\BTL\BTL\BTL\QLXM\bin\Debug\System.Buffers.xml
+D:\CODE\NET\BTL\BTL\BTL\QLXM\bin\Debug\System.Memory.xml
+D:\CODE\NET\BTL\BTL\BTL\QLXM\bin\Debug\System.Numerics.Vectors.xml
+D:\CODE\NET\BTL\BTL\BTL\QLXM\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\CODE\NET\BTL\BTL\BTL\QLXM\bin\Debug\System.Security.Cryptography.Xml.xml
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.csproj.AssemblyReference.cache
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.Frmchinh.resources
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.FrmBaoCaoBanHang.resources
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.FrmBaoCaoKetQuaHoatDongKinhDoanh.resources
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.FrmBaoCaoNhapHang.resources
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.FrmDangNhap.resources
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.FrmHangHoa.resources
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.FrmHoaDonNhapHang.resources
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.FrmKhachHang.resources
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.FrmMauSac.resources
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.FrmNhaCungCap.resources
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.FrmTimKiemHangHoa.resources
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.FrmTimKiemHoaDonBanHang.resources
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.FrmTimKiemHoaDonNhapHang.resources
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.FrmTimKiemKhachHang.resources
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.FrmTinhTrang.resources
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.Properties.Resources.resources
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.csproj.GenerateResource.cache
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.csproj.CoreCompileInputs.cache
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.csproj.Up2Date
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.exe
+D:\CODE\NET\BTL\BTL\BTL\QLXM\obj\Debug\QLXM.pdb
